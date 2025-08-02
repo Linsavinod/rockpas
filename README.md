@@ -7,8 +7,7 @@
 
 ### Team Members
 - Team Lead: Linsa Vinod – [Your College Name]
-- Member 2: [Name] – [College]
-- Member 3: [Name] – [College]
+
 
 ### Project Description
 Rockpas is a Flutter app that looks like it’s going to change the world, but doesn't. It exists. It runs. Sometimes that’s enough.
